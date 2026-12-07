@@ -9,5 +9,6 @@ def root():
 
 
 @app.get("/health")
+#health end point
 def health():
     return {"status": "ok"}
